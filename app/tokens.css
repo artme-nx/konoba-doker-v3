@@ -1,0 +1,85 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify design/tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-notte-700: #423527;
+  --primitive-color-notte-800: #2C241B;
+  --primitive-color-notte-900: #1E1812;
+  --primitive-color-notte-950: #14100D;
+  --primitive-color-kamen-100: #F5EDE0;
+  --primitive-color-kamen-200: #EDE1CC;
+  --primitive-color-kamen-300: #DCCEB0;
+  --primitive-color-kamen-500: #A99878;
+  --primitive-color-maslina-400: #8A9A63;
+  --primitive-color-maslina-500: #6B7A4C;
+  --primitive-color-maslina-700: #4B5638;
+  --primitive-color-maslina-900: #2C3320;
+  --primitive-color-vino-500: #832534;
+  --primitive-color-vino-600: #6B1E2A;
+  --primitive-color-vino-700: #591620;
+  --primitive-color-vino-900: #350D13;
+  --primitive-color-zar-400: #D9B267;
+  --primitive-color-zar-500: #C9A24B;
+  --primitive-font-display: var(--font-newsreader), 'Newsreader', Georgia, serif;
+  --primitive-font-sans: var(--font-inter), system-ui, sans-serif;
+  --primitive-font-mono: var(--font-geist-mono), 'SF Mono', monospace;
+  --primitive-motion-duration-micro: 160ms;
+  --primitive-motion-duration-base: 320ms;
+  --primitive-motion-duration-flip: 560ms;
+  --primitive-motion-duration-deal: 800ms;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-deal-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.22em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #14100D;
+  --foreground: #F5EDE0;
+  --card: #F5EDE0;
+  --card-foreground: #14100D;
+  --card-muted: #EDE1CC;
+  --popover: #1E1812;
+  --popover-foreground: #F5EDE0;
+  --primary: #832534;
+  --primary-foreground: #F5EDE0;
+  --secondary: #4B5638;
+  --secondary-foreground: #F5EDE0;
+  --muted: #1E1812;
+  --muted-foreground: #A99878;
+  --accent: #2C241B;
+  --accent-foreground: #F5EDE0;
+  --destructive: #591620;
+  --border: #2C241B;
+  --input: #2C241B;
+  --ring: #C9A24B;
+  --radius: 1.25rem;
+  --suit-red: #6B1E2A;
+  --suit-black: #14100D;
+  --gold: #C9A24B;
+  --olive: #6B7A4C;
+  --surface-line: #2C241B;
+  --type-display: var(--font-newsreader), 'Newsreader', Georgia, serif;
+  --type-body: var(--font-inter), system-ui, sans-serif;
+  --type-label: var(--font-geist-mono), 'SF Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-deal: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-micro: 160ms;
+  --duration-base: 320ms;
+  --duration-flip: 560ms;
+  --duration-deal: 800ms;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.22em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --card-radius: 1.25rem;
+  --card-index-size: 0.7rem;
+  --card-shadow-rest: 0 1px 2px rgba(20, 16, 13, 0.25), 0 12px 28px -12px rgba(20, 16, 13, 0.45);
+  --card-shadow-lift: 0 4px 10px rgba(20, 16, 13, 0.3), 0 30px 48px -16px rgba(20, 16, 13, 0.55);
+  --table-felt-glow: radial-gradient(ellipse 90% 60% at 50% 10%, rgba(131, 37, 52, 0.22), transparent 60%);
+  --table-vignette: radial-gradient(ellipse 120% 90% at 50% 50%, transparent 45%, rgba(20, 16, 13, 0.55) 100%);
+}
