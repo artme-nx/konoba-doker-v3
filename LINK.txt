@@ -1,0 +1,4 @@
+Klijent: Konoba Đoker
+Live URL: https://artme-nx.github.io/konoba-doker-v3/
+Repo URL: https://github.com/artme-nx/konoba-doker-v3
+Datum objave: 2026-07-10
