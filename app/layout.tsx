@@ -36,6 +36,32 @@ export default function RootLayout({
       className={`${newsreader.variable} ${inter.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-felt">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Restaurant",
+              name: "Konoba Đoker",
+              description:
+                "Obiteljska konoba u Pakoštanima, između mora i Vranskog jezera. Peka, janjetina, riba na buzaru, povrće iz vlastitog vrta.",
+              servesCuisine: ["Dalmatinska", "Riba i plodovi mora", "Roštilj"],
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "Ul. kraljice Jelene 27",
+                addressLocality: "Pakoštane",
+                postalCode: "23211",
+                addressRegion: "Zadarska županija",
+                addressCountry: "HR",
+              },
+              telephone: "+385953985560",
+              url: "https://artme-nx.github.io/konoba-doker-v3/",
+              priceRange: "€€",
+              acceptsReservations: "True",
+              openingHours: ["Mo-Sa 10:30-23:00", "Su 12:00-23:00"],
+            }),
+          }}
+        />
         <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>

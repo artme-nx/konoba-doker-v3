@@ -29,8 +29,8 @@ export default function Home() {
                 zamišljeno kao domaći stol pod krošnjama: opušteno, zeleno i bez žurbe.
               </p>
               <p className="mt-4 text-sm leading-relaxed text-card-foreground/85 sm:text-base">
-                Konoba ima oko 100 mjesta, na terasi i u zatvorenom dijelu, pa je jednako
-                prikladna za večeru u dvoje kao i za veće obiteljske stolove.
+                Konoba ima terasu i zatvoreni dio, pa je jednako prikladna za
+                večeru u dvoje kao i za veće obiteljske stolove i slavlja.
               </p>
             </PlayingCard>
           </DealCard>
@@ -98,20 +98,20 @@ export default function Home() {
           <div className="grid gap-5 sm:grid-cols-3">
             <DealCard direction="up" delay={0}>
               <PlayingCard rank="Q" suit="gold" className="h-full text-center">
-                <p className="font-display text-4xl italic tracking-[var(--tracking-display)]">4.5 / 5</p>
-                <p className="mt-2 text-sm text-card-foreground/70">Ocjena na Restaurant Guru</p>
+                <p className="font-display text-4xl italic tracking-[var(--tracking-display)]">4,6 / 5</p>
+                <p className="mt-2 text-sm text-card-foreground/70">Ocjena na Googleu</p>
               </PlayingCard>
             </DealCard>
             <DealCard direction="up" delay={0.08}>
               <PlayingCard rank="J" suit="red" className="h-full text-center">
-                <p className="font-display text-4xl italic tracking-[var(--tracking-display)]">#2</p>
-                <p className="mt-2 text-sm text-card-foreground/70">od 52 konobe u Pakoštanu</p>
+                <p className="font-display text-4xl italic tracking-[var(--tracking-display)]">746</p>
+                <p className="mt-2 text-sm text-card-foreground/70">recenzija na Googleu</p>
               </PlayingCard>
             </DealCard>
             <DealCard direction="up" delay={0.16}>
               <PlayingCard rank="10" suit="black" className="h-full text-center">
-                <p className="font-display text-4xl italic tracking-[var(--tracking-display)]">476</p>
-                <p className="mt-2 text-sm text-card-foreground/70">recenzija gostiju</p>
+                <p className="font-display text-4xl italic tracking-[var(--tracking-display)]">15–30 €</p>
+                <p className="mt-2 text-sm text-card-foreground/70">po osobi</p>
               </PlayingCard>
             </DealCard>
           </div>
@@ -149,7 +149,7 @@ export default function Home() {
                 </div>
                 <div>
                   <dt className="text-label text-card-foreground/50">Radno vrijeme</dt>
-                  <dd className="mt-1 text-card-foreground">Svaki dan · 12:00 – 24:00</dd>
+                  <dd className="mt-1 text-card-foreground">Pon–sub 10:30–23:00 · ned 12:00–23:00</dd>
                 </div>
                 <div>
                   <dt className="text-label text-card-foreground/50">Napomena</dt>
